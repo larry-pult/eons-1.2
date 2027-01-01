@@ -1,0 +1,12 @@
+# Local probes and renderer output
+/results/
+/trials/
+/long/
+/tests/gl.node
+/tests/frames/
+/saved.html
+/*.jpg
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

@@ -1,0 +1,22 @@
+OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1 llvmpipe (LLVM 19.1.7, 256 bits)
+current Wicktails at 228 s 150
+relocated first difference at 0.2 s random state 143235593 vs 143714654
+relocated first difference at 0.8 s first small flier decision timer 0.7182657797075809 vs 0.674011305551976
+relocated first difference at 1.5 s total sips by small fliers 62 vs 63
+relocated first difference at 1.5 s sum of harp nectar 484.047380366925 vs 483.9336986064721
+relocated first difference at 25.9 s sum of live Wicktail x positions -2792.1344360628514 vs -2792.1191419561774
+relocated first difference at 42 s living Wicktails 154 vs 155
+relocated Wicktails at 228 s 166
+controlled Wicktails at 228 s 150
+Final match with current land relocated false controlled true
+Final match with current reef relocated false controlled true
+Final match with current foragers relocated false controlled true
+Final match with current formation relocated false controlled false
+old headings first difference at 0.2 s random state 143235593 vs 143714654
+old headings first difference at 0.8 s first small flier decision timer 0.7182657797075809 vs 0.674011305551976
+old headings first difference at 1.5 s total sips by small fliers 62 vs 63
+old headings first difference at 1.5 s sum of harp nectar 484.047380366925 vs 483.9336986064721
+old headings first difference at 25.9 s sum of live Wicktail x positions -2792.1344360628514 vs -2792.1191419561774
+old headings first difference at 42 s living Wicktails 154 vs 155
+old headings Wicktails at 228 s 151
+19 checks OK

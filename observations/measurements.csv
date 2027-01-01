@@ -1,0 +1,164 @@
+site,tick,subject,state,measurement,value
+Amber Run,101,Veiljack 11,Stalking,gap_to_Wicktail_9_m,11.504
+Amber Run,101,Wicktail 9,Shadowing grazers,alive,1
+Amber Run,102,Veiljack 11,Stalking,gap_to_Wicktail_9_m,11.450
+Amber Run,102,Wicktail 9,Shadowing grazers,alive,1
+Amber Run,103,Veiljack 11,Stalking,gap_to_Wicktail_9_m,11.417
+Amber Run,103,Wicktail 9,Shadowing grazers,alive,1
+Amber Run,104,Veiljack 11,Stalking,gap_to_Wicktail_9_m,11.396
+Amber Run,104,Wicktail 9,Shadowing grazers,alive,1
+Amber Run,105,Veiljack 11,Stalking,gap_to_Wicktail_9_m,11.362
+Amber Run,105,Wicktail 9,Shadowing grazers,alive,1
+Amber Run,106,Veiljack 11,Stalking,gap_to_Wicktail_9_m,11.150
+Amber Run,106,Wicktail 9,Listening,alive,1
+Amber Run,107,Veiljack 11,Stalking,gap_to_Wicktail_9_m,10.949
+Amber Run,107,Wicktail 9,Listening,alive,1
+Amber Run,108,Veiljack 11,Stalking,gap_to_Wicktail_9_m,10.759
+Amber Run,108,Wicktail 9,Listening,alive,1
+Amber Run,109,Veiljack 11,Stalking,gap_to_Wicktail_9_m,10.668
+Amber Run,109,Wicktail 9,Shadowing grazers,alive,1
+Amber Run,110,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,10.223
+Amber Run,110,Wicktail 9,Fleeing,alive,1
+Amber Run,111,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,9.570
+Amber Run,111,Wicktail 9,Fleeing,alive,1
+Amber Run,112,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,9.047
+Amber Run,112,Wicktail 9,Fleeing,alive,1
+Amber Run,113,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,8.518
+Amber Run,113,Wicktail 9,Fleeing,alive,1
+Amber Run,114,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,7.997
+Amber Run,114,Wicktail 9,Fleeing,alive,1
+Amber Run,115,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,7.529
+Amber Run,115,Wicktail 9,Fleeing,alive,1
+Amber Run,116,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,7.090
+Amber Run,116,Wicktail 9,Fleeing,alive,1
+Amber Run,117,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,6.665
+Amber Run,117,Wicktail 9,Fleeing,alive,1
+Amber Run,118,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,6.254
+Amber Run,118,Wicktail 9,Fleeing,alive,1
+Amber Run,119,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,5.854
+Amber Run,119,Wicktail 9,Fleeing,alive,1
+Amber Run,120,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,5.466
+Amber Run,120,Wicktail 9,Fleeing,alive,1
+Amber Run,121,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,5.087
+Amber Run,121,Wicktail 9,Fleeing,alive,1
+Amber Run,122,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,4.717
+Amber Run,122,Wicktail 9,Fleeing,alive,1
+Amber Run,123,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,4.354
+Amber Run,123,Wicktail 9,Fleeing,alive,1
+Amber Run,124,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,3.999
+Amber Run,124,Wicktail 9,Fleeing,alive,1
+Amber Run,125,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,3.648
+Amber Run,125,Wicktail 9,Fleeing,alive,1
+Amber Run,126,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,3.302
+Amber Run,126,Wicktail 9,Fleeing,alive,1
+Amber Run,127,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,2.959
+Amber Run,127,Wicktail 9,Fleeing,alive,1
+Amber Run,128,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,2.619
+Amber Run,128,Wicktail 9,Fleeing,alive,1
+Amber Run,129,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,2.281
+Amber Run,129,Wicktail 9,Fleeing,alive,1
+Amber Run,130,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,1.945
+Amber Run,130,Wicktail 9,Fleeing,alive,1
+Amber Run,131,Veiljack 11,Pursuing,gap_to_Wicktail_9_m,1.609
+Amber Run,131,Wicktail 9,Fleeing,alive,1
+Amber Run,132,Veiljack 11,Catching breath,gap_to_Wicktail_9_m,1.846
+Amber Run,132,Wicktail 9,Fleeing,alive,1
+Amber Run,133,Veiljack 11,Catching breath,gap_to_Wicktail_9_m,2.286
+Amber Run,133,Wicktail 9,Fleeing,alive,1
+Amber Run,134,Veiljack 11,Catching breath,gap_to_Wicktail_9_m,2.792
+Amber Run,134,Wicktail 9,Fleeing,alive,1
+Amber Run,135,Veiljack 11,Catching breath,gap_to_Wicktail_9_m,3.329
+Amber Run,135,Wicktail 9,Fleeing,alive,1
+Amber Run,136,Veiljack 11,Catching breath,gap_to_Wicktail_9_m,3.457
+Amber Run,136,Wicktail 9,Fleeing,alive,1
+Amber Run,199,Wicktail 4,Seeking pulp,cargo_code,0
+Amber Run,199,Wicktail 4,Seeking pulp,trips,0
+Amber Run,200,Wicktail 4,Seeking pulp,cargo_code,0
+Amber Run,200,Wicktail 4,Seeking pulp,trips,0
+Amber Run,201,Wicktail 4,Gathering pulp,cargo_code,1
+Amber Run,201,Wicktail 4,Gathering pulp,trips,0
+Amber Run,202,Wicktail 4,Gathering pulp,cargo_code,1
+Amber Run,202,Wicktail 4,Gathering pulp,trips,0
+Amber Run,203,Wicktail 4,Gathering pulp,cargo_code,1
+Amber Run,203,Wicktail 4,Gathering pulp,trips,0
+Amber Run,204,Wicktail 4,Gathering pulp,cargo_code,1
+Amber Run,204,Wicktail 4,Gathering pulp,trips,0
+Amber Run,205,Wicktail 4,Gathering pulp,cargo_code,1
+Amber Run,205,Wicktail 4,Gathering pulp,trips,0
+Amber Run,206,Wicktail 4,Gathering pulp,cargo_code,1
+Amber Run,206,Wicktail 4,Gathering pulp,trips,0
+Amber Run,207,Wicktail 4,Gathering pulp,cargo_code,1
+Amber Run,207,Wicktail 4,Gathering pulp,trips,0
+Amber Run,208,Wicktail 4,Gathering pulp,cargo_code,1
+Amber Run,208,Wicktail 4,Gathering pulp,trips,0
+Amber Run,209,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,209,Wicktail 4,Carrying food,trips,0
+Amber Run,210,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,210,Wicktail 4,Carrying food,trips,0
+Amber Run,211,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,211,Wicktail 4,Carrying food,trips,0
+Amber Run,212,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,212,Wicktail 4,Carrying food,trips,0
+Amber Run,213,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,213,Wicktail 4,Carrying food,trips,0
+Amber Run,214,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,214,Wicktail 4,Carrying food,trips,0
+Amber Run,215,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,215,Wicktail 4,Carrying food,trips,0
+Amber Run,216,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,216,Wicktail 4,Carrying food,trips,0
+Amber Run,217,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,217,Wicktail 4,Carrying food,trips,0
+Amber Run,218,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,218,Wicktail 4,Carrying food,trips,0
+Amber Run,219,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,219,Wicktail 4,Carrying food,trips,0
+Amber Run,220,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,220,Wicktail 4,Carrying food,trips,0
+Amber Run,221,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,221,Wicktail 4,Carrying food,trips,0
+Amber Run,222,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,222,Wicktail 4,Carrying food,trips,0
+Amber Run,223,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,223,Wicktail 4,Carrying food,trips,0
+Amber Run,224,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,224,Wicktail 4,Carrying food,trips,0
+Amber Run,225,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,225,Wicktail 4,Carrying food,trips,0
+Amber Run,226,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,226,Wicktail 4,Carrying food,trips,0
+Amber Run,227,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,227,Wicktail 4,Carrying food,trips,0
+Amber Run,228,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,228,Wicktail 4,Carrying food,trips,0
+Amber Run,229,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,229,Wicktail 4,Carrying food,trips,0
+Amber Run,230,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,230,Wicktail 4,Carrying food,trips,0
+Amber Run,231,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,231,Wicktail 4,Carrying food,trips,0
+Amber Run,232,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,232,Wicktail 4,Carrying food,trips,0
+Amber Run,233,Wicktail 4,Carrying food,cargo_code,1
+Amber Run,233,Wicktail 4,Carrying food,trips,0
+Amber Run,234,Wicktail 4,Feeding the brood,cargo_code,0
+Amber Run,234,Wicktail 4,Feeding the brood,trips,1
+Amber Run,235,Wicktail 4,Feeding the brood,cargo_code,0
+Amber Run,235,Wicktail 4,Feeding the brood,trips,1
+Amber Run,236,Wicktail 4,Feeding the brood,cargo_code,0
+Amber Run,236,Wicktail 4,Feeding the brood,trips,1
+Gloaming,25,flier index 36,feeding patch,recent_feeders,7
+Gloaming,25,flier index 36,feeding patch,distance_from_pluck_m,24.59
+Gloaming,35,flier index 41,feeding patch,recent_feeders,9
+Gloaming,35,flier index 41,feeding patch,distance_from_pluck_m,22.76
+Gloaming,45,flier index 32,feeding patch,recent_feeders,6
+Gloaming,45,flier index 32,feeding patch,distance_from_pluck_m,21.16
+Gloaming,52,flier index 29,feeding patch,recent_feeders,8
+Gloaming,52,flier index 29,feeding patch,distance_from_pluck_m,20.33
+Opal Sound,0,Tideweaver site 0,Cresting,head_above_water_m,6.70
+Opal Sound,16,Tideweaver site 0,Cresting,head_above_water_m,7.59
+Opal Sound,35,Tideweaver site 0,Cresting,head_above_water_m,3.62
+Opal Sound,54,Tideweaver site 0,Surfacing,head_above_water_m,0.81
+Opal Sound,75,Tideweaver site 0,Surfacing,head_above_water_m,0.54
+Opal Sound,98,Tideweaver site 0,Gliding below,head_above_water_m,-2.00
+Opal Sound,125,Tideweaver site 0,Gliding below,head_above_water_m,-1.97

@@ -1,0 +1,26 @@
+OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1 llvmpipe (LLVM 19.1.7, 256 bits)
+base reach 1.678123022917658 dist 1.6585316765222307 miss -0.019591346395427367 hunter and victim state Feeding on prey Killed by a veiljack bellback pos -52.796391822642136 -17.722568796574887
+base Killed by a veiljack
+base kills by 71 [ [ 'wick', 69, 4.1 ] ] animal 69 Killed by a veiljack 0 births 2 activity 7
+alarm reach 1.678123022917658 dist 1.6786247329952733 miss 0.0005017100776152361 hunter and victim state Pursuing Fleeing bellback pos -52.806170391936604 -17.752070757137577
+alarm Under cover
+alarm kills by 71 [ [ 'wick', 64, 46.9 ] ] animal 69 Seeking pulp 4 births 0 activity 5
+only62 reach 1.678123022917658 dist 1.6786247329952733 miss 0.0005017100776152361 hunter and victim state Pursuing Fleeing bellback pos -52.806170391936604 -17.752070757137577
+only62 Under cover
+only62 kills by 71 [ [ 'wick', 66, 43.4 ] ] animal 69 Gathering pulp 3 births 0 activity 5
+except62 reach 1.678123022917658 dist 1.6585316765222307 miss -0.019591346395427367 hunter and victim state Feeding on prey Killed by a veiljack bellback pos -52.796391822642136 -17.722568796574887
+except62 Killed by a veiljack
+except62 kills by 71 [ [ 'wick', 69, 4.1 ] ] animal 69 Killed by a veiljack 0 births 2 activity 7
+only69 reach 1.678123022917658 dist 1.6585316765222307 miss -0.019591346395427367 hunter and victim state Feeding on prey Killed by a veiljack bellback pos -52.796391822642136 -17.722568796574887
+only69 Killed by a veiljack
+only69 kills by 71 [ [ 'wick', 69, 4.1 ] ] animal 69 Killed by a veiljack 0 births 2 activity 7
+except69 reach 1.678123022917658 dist 1.6786247329952733 miss 0.0005017100776152361 hunter and victim state Pursuing Fleeing bellback pos -52.806170391936604 -17.752070757137577
+except69 Under cover
+except69 kills by 71 [ [ 'wick', 64, 46.9 ] ] animal 69 Seeking pulp 4 births 0 activity 5
+swapRngInControl reach 1.678123022917658 dist 1.6585316765222307 miss -0.019591346395427367 hunter and victim state Feeding on prey Killed by a veiljack bellback pos -52.796391822642136 -17.722568796574887
+swapRngInControl Killed by a veiljack
+swapRngInControl kills by 71 [ [ 'wick', 69, 4.1 ] ] animal 69 Killed by a veiljack 0 births 2 activity 7
+swapRngInAlarm reach 1.678123022917658 dist 1.6786247329952733 miss 0.0005017100776152361 hunter and victim state Pursuing Fleeing bellback pos -52.806170391936604 -17.752070757137577
+swapRngInAlarm Under cover
+swapRngInAlarm kills by 71 [ [ 'wick', 67, 30.1 ] ] animal 69 Carrying food 3 births 1 activity 7
+0 checks OK

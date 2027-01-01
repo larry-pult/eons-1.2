@@ -1,0 +1,42 @@
+OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1 llvmpipe (LLVM 19.1.7, 256 bits)
+jack region 6 The Leeward Scar
+attack -1 35 3.79 8.43 Fleeing 3.2 Pursuing 1
+attack -1 36 2.97 8.4 Fleeing 3.1 Pursuing 1
+attack -1 37 2.26 8.16 Fleeing 3.0 Pursuing 1
+attack -1 38 1.79 7.72 Fleeing 2.9 Pursuing 1
+attack -1 39 1.45 7.19 Fleeing 2.8 Pursuing 1
+attack -1 40 1.26 6.63 Fleeing 2.7 Pursuing 1
+attack -1 41 1.66 6.19 Killed by a veiljack 0.0 Feeding on prey 0
+attack -1 42 1.66 6.19 Killed by a veiljack 0.0 Feeding on prey 0
+attack -1 43 1.66 6.19 Killed by a veiljack 0.0 Feeding on prey 0
+attack -1 44 1.66 6.19 Killed by a veiljack 0.0 Feeding on prey 0
+attack -1 45 1.66 6.19 Killed by a veiljack 0.0 Feeding on prey 0
+attack -1 46 1.66 6.19 Killed by a veiljack 0.0 Feeding on prey 0
+attack -1 51 1.66 6.19 Killed by a veiljack 0.0 Feeding on prey 0
+attack -1 61 1.66 6.19 Killed by a veiljack 0.0 Feeding on prey 0
+attack -1 71 1.66 6.19 Killed by a veiljack 0.0 Feeding on prey 0
+alarm at tick -1 kills [["wick",69,4.1]] victim #69 Killed by a veiljack 0 district 1 2 7 island {"bell":2,"jack":0,"wick":17} path [[3.5,"Pursuing:69"],[4.1,"Feeding on prey:-"],[10.7,"Digesting:-"]]
+attack 38 35 3.79 8.43 Fleeing 3.2 Pursuing 1
+attack 38 36 2.97 8.4 Fleeing 3.1 Pursuing 1
+attack 38 37 2.26 8.16 Fleeing 3.0 Pursuing 1
+attack 38 38 1.79 7.72 Fleeing 2.9 Pursuing 1
+attack 38 39 1.45 7.19 Fleeing 3.6 Pursuing 1
+attack 38 40 1.26 6.63 Fleeing 3.5 Pursuing 1
+attack 38 41 1.2 6.17 Fleeing 3.4 Pursuing 1
+attack 38 42 1.3 5.7 Fleeing 3.3 Pursuing 1
+attack 38 43 1.4 5.16 Fleeing 3.2 Pursuing 1
+attack 38 44 1.4 4.6 Fleeing 3.1 Pursuing 1
+attack 38 45 1.35 4.02 Fleeing 3.0 Pursuing 1
+attack 38 46 1.31 3.44 Fleeing 2.9 Pursuing 1
+attack 38 51 1.41 1.7 Under cover 2.4 Catching breath 1
+attack 38 61 0.78 1.7 Under cover 1.4 Catching breath 1
+attack 38 71 0.86 1.7 Under cover 0.4 Catching breath 1
+alarm at tick 38 kills [["wick",64,46.9]] victim #69 Seeking pulp 4 district 1 0 5 island {"bell":2,"jack":0,"wick":17} path [[3.5,"Pursuing:69"],[4.9,"Catching breath:-"],[11.8,"Stalking:65"],[11.9,"Pursuing:65"],[12.7,"Catching breath:-"],[22.3,"Stalking:69"],[22.4,"Pursuing:69"],[22.6,"Catching breath:-"],[31.2,"Stalking:69"],[33.7,"Pursuing:69"],[34.2,"Catching breath:-"],[41.3,"Stalking:64"],[45.5,"Pursuing:64"],[46.9,"Feeding on prey:-"]]
+alarm at tick 40 kills [["wick",69,4.1]] victim #69 Killed by a veiljack 0 district 1 1 7 island {"bell":2,"jack":0,"wick":17} path [[3.5,"Pursuing:69"],[4.1,"Feeding on prey:-"],[10.8,"Digesting:-"],[63.8,"Stalking:68"]]
+alarm at tick 41 kills [["wick",69,4.1]] victim #69 Killed by a veiljack 0 district 1 2 8 island {"bell":2,"jack":0,"wick":17} path [[3.5,"Pursuing:69"],[4.1,"Feeding on prey:-"],[10.7,"Digesting:-"]]
+alarm at tick 37 kills [["wick",70,29.7]] victim #69 Under cover 3 district 1 0 6 island {"bell":2,"jack":0,"wick":17} path [[3.5,"Pursuing:69"],[4.9,"Catching breath:-"],[11.8,"Stalking:65"],[11.9,"Pursuing:65"],[12.7,"Catching breath:-"],[20.9,"Stalking:65"],[21,"Pursuing:65"],[22,"Catching breath:-"],[29.5,"Stalking:70"],[29.6,"Pursuing:70"],[29.7,"Feeding on prey:-"],[36.3,"Digesting:-"],[59.5,"Stalking:66"],[60.6,"Pursuing:66"]]
+alarm at tick 39 kills [["wick",69,4.1]] victim #69 Killed by a veiljack 0 district 1 2 8 island {"bell":2,"jack":0,"wick":17} path [[3.5,"Pursuing:69"],[4.1,"Feeding on prey:-"],[10.8,"Digesting:-"],[63.6,"Stalking:68"]]
+alarm at tick 36 kills [["wick",66,38.7]] victim #69 Shadowing grazers 4 district 1 0 6 island {"bell":2,"jack":0,"wick":17} path [[3.5,"Pursuing:69"],[5,"Catching breath:-"],[12,"Stalking:65"],[12.1,"Pursuing:65"],[12.8,"Catching breath:-"],[21.7,"Stalking:64"],[21.8,"Pursuing:64"],[22,"Catching breath:-"],[34.1,"Stalking:66"],[37.5,"Pursuing:66"],[38.7,"Feeding on prey:-"],[47.4,"Digesting:-"]]
+alarm at tick 35 kills [["wick",68,40.1]] victim #69 Carrying food 3 district 1 0 5 island {"bell":2,"jack":0,"wick":17} path [[3.5,"Pursuing:69"],[5,"Catching breath:-"],[12.2,"Stalking:65"],[12.3,"Pursuing:65"],[12.9,"Catching breath:-"],[22.1,"Stalking:68"],[22.2,"Catching breath:-"],[29.9,"Stalking:69"],[30,"Pursuing:69"],[31.4,"Catching breath:-"],[39.9,"Stalking:68"],[40,"Pursuing:68"],[40.1,"Feeding on prey:-"],[48.3,"Digesting:-"]]
+alarm at tick 34 kills [["wick",67,20.7]] victim #69 Shadowing grazers 3 district 1 1 7 island {"bell":2,"jack":0,"wick":17} path [[3.5,"Pursuing:69"],[5,"Catching breath:-"],[12.2,"Stalking:65"],[12.3,"Pursuing:65"],[12.9,"Catching breath:-"],[20.3,"Stalking:67"],[20.4,"Pursuing:67"],[20.7,"Feeding on prey:-"],[27.3,"Digesting:-"],[60.7,"Stalking:68"],[63.3,"Catching breath:-"]]
+0 checks OK
